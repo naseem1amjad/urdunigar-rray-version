@@ -1,4 +1,4 @@
-# Note: New version of UrduNigar can be found at https://www.naseemamjad.com/urdunigar/ having AI features
+# Note: New version of UrduNigar (AI) can be found at https://www.naseemamjad.com/urdunigar/ having AI features
 
 ## UrduNigar-RRay-version
 
@@ -23,4 +23,9 @@ A standard is devised by developer of Urdu Nigar for conversion from Urdu Script
 For more details, kindly visit http://www.ajsoftpk.com/urdunigarunicode/help-on-urdu-nigar-rray-version/Roman-Urdu-Standard.htm
 
 ### Download
-The Exe (setup) can be downloaded from https://www.ajsoftpk.com/naseem_amjad/urdu/
+The Exe (setup) can be downloaded from https://www.ajsoftpk.com/naseem_amjad/urdu/ (discontinued)
+
+The latest version of Urdu Nigar Multiplatform can be downloaded from https://www.naseemamjad.com/urdunigar/download.php
+
+### Online Urdu Keyboard
+Online Urdu Typing can be done at https://www.naseemamjad.com/urdunigar/webapp/
