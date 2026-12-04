@@ -29,3 +29,6 @@ The latest version of Urdu Nigar Multiplatform can be downloaded from https://ww
 
 ### Online Urdu Keyboard
 Online Urdu Typing can be done at https://www.naseemamjad.com/urdunigar/webapp/
+
+### History of Urdu Nigar
+Information about different versions of Urdu Nigar can be found at https://www.naseemamjad.com/urdunigar/urdu-nigar-history.html
