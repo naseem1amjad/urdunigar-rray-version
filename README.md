@@ -1,4 +1,4 @@
-# Note: New version of UrduNigar (AI) can be found at https://www.naseemamjad.com/urdunigar/ having AI features
+# Note: New version of UrduNigar (Multiplatform) can be found at https://www.naseemamjad.com/urdunigar/ having AI features
 
 ## UrduNigar-RRay-version
 
